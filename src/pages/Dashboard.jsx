@@ -33,15 +33,16 @@ export default function Dashboard() {
             bg: 'bg-orange-50',
             border: 'hover:border-orange-200',
         },
-        {
-            title: 'Apply for Leave',
-            description: 'Mark dates you won\'t be eating. Remember the 8 PM cutoff.',
-            icon: CalendarOff,
-            path: '/dashboard/leave',
-            color: 'text-red-600',
-            bg: 'bg-red-50',
-            border: 'hover:border-red-200',
-        },
+        // FROZEN: Leave option disabled — leaves are now admin-granted only
+        // {
+        //     title: 'Apply for Leave',
+        //     description: 'Mark dates you won\'t be eating. Remember the 8 PM cutoff.',
+        //     icon: CalendarOff,
+        //     path: '/dashboard/leave',
+        //     color: 'text-red-600',
+        //     bg: 'bg-red-50',
+        //     border: 'hover:border-red-200',
+        // },
         {
             title: 'View Monthly Bill',
             description: 'Track your expenses, attendance, and total payable amount.',

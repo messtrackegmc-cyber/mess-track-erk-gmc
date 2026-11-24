@@ -2,7 +2,8 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import MessMenu from './pages/MessMenu';
-import LeaveSelection from './pages/LeaveSelection';
+// FROZEN: LeaveSelection import disabled — leaves are now admin-granted only
+// import LeaveSelection from './pages/LeaveSelection';
 import MessBill from './pages/MessBill';
 import Profile from './pages/Profile';
 import AdminDashboard from './pages/AdminDashboard';
@@ -50,7 +51,8 @@ export default function App() {
                 <Route index element={<Dashboard />} />
                 <Route path="scan" element={<ScanMeal />} />
                 <Route path="menu" element={<MessMenu />} />
-                <Route path="leave" element={<LeaveSelection />} />
+                {/* FROZEN: Leave route disabled — redirects students back to dashboard */}
+                <Route path="leave" element={<Navigate to="/dashboard" replace />} />
                 <Route path="bill" element={<MessBill />} />
                 <Route path="balance" element={<Balance />} />
                 <Route path="profile" element={<Profile />} />
